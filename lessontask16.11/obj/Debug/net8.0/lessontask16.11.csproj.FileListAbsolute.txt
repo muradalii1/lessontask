@@ -1,0 +1,14 @@
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\bin\Debug\net8.0\lessontask16.11.exe
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\bin\Debug\net8.0\lessontask16.11.deps.json
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\bin\Debug\net8.0\lessontask16.11.runtimeconfig.json
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\bin\Debug\net8.0\lessontask16.11.dll
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\bin\Debug\net8.0\lessontask16.11.pdb
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\lessontask16.11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\lessontask16.11.AssemblyInfoInputs.cache
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\lessontask16.11.AssemblyInfo.cs
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\lessontask16.11.csproj.CoreCompileInputs.cache
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\lessontask16.11.dll
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\refint\lessontask16.11.dll
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\lessontask16.11.pdb
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\lessontask16.11.genruntimeconfig.cache
+C:\Users\muradzal\Desktop\lessontask16.11\lessontask16.11\obj\Debug\net8.0\ref\lessontask16.11.dll
